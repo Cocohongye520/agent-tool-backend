@@ -1,0 +1,24 @@
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# 虚拟环境
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 运行产物
+workspace/
+*.log
